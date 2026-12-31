@@ -1,0 +1,9 @@
+........................................................................ [ 23%]
+........................................................................ [ 46%]
+........................................................................ [ 69%]
+........................................................................ [ 92%]
+.............xx.........                                                 [100%]
+=========================== short test summary info ============================
+XFAIL tests/allure_pytest/externals/pytest_lazy_fixture/pytest_lazy_fixture_test.py::test_lazy_fixture - Lazy-fixture is incompatible with pytest 8 (see TvoroG/pytest-lazy-fixture#65)
+XFAIL tests/allure_pytest/externals/pytest_lazy_fixture/pytest_lazy_fixture_test.py::test_nested_lazy_fixture - Lazy-fixture is incompatible with pytest 8 (see TvoroG/pytest-lazy-fixture#65)
+310 passed, 2 xfailed in 9.02s

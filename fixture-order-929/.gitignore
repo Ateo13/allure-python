@@ -1,0 +1,8 @@
+/adapter/
+/base-src/
+/patch-src/
+/baseline/
+/patched/
+/workers/
+/ten/
+__pycache__/
